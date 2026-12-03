@@ -125,6 +125,11 @@ export const pages = [
         href: 'https://prideslab.com/oscars',
         description: 'My Oscars predictions for the current year.',
     },
+    {
+        title: 'Good eats',
+        href: 'https://prideslab.com/goodeats',
+        description: 'Food & restaurant recs in NYC.',
+    },
 ]
 
 export const integrations = {
