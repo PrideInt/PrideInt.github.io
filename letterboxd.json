@@ -1,10 +1,43 @@
 {
   "profileUrl": "https://letterboxd.com/pridelightbourn/",
   "user": "pridelightbourn",
-  "fetchedAt": "2026-12-03T22:51:13.699Z",
+  "fetchedAt": "2026-12-07T00:06:17.829Z",
   "banner": null,
   "favorites": [],
   "films": [
+    {
+      "title": "If I Go Will They Miss Me",
+      "year": "2026",
+      "rating": 4.5,
+      "liked": true,
+      "rewatch": false,
+      "watchedDate": "2026-12-06",
+      "url": "https://letterboxd.com/pridelightbourn/film/if-i-go-will-they-miss-me-2026/",
+      "slug": "if-i-go-will-they-miss-me-2026",
+      "poster": "letterboxd/recent-1.jpg"
+    },
+    {
+      "title": "Another",
+      "year": "2012",
+      "rating": 3.5,
+      "liked": false,
+      "rewatch": false,
+      "watchedDate": "2026-12-04",
+      "url": "https://letterboxd.com/pridelightbourn/film/another-2012-1/",
+      "slug": "another-2012-1",
+      "poster": "letterboxd/recent-2.jpg"
+    },
+    {
+      "title": "Hope",
+      "year": "2026",
+      "rating": 5,
+      "liked": true,
+      "rewatch": true,
+      "watchedDate": "2026-12-03",
+      "url": "https://letterboxd.com/pridelightbourn/film/hope-2026/1/",
+      "slug": "hope-2026",
+      "poster": "letterboxd/recent-3.jpg"
+    },
     {
       "title": "Ramayana: Rise of a Legend",
       "year": "2026",
@@ -14,39 +47,6 @@
       "watchedDate": "2026-11-28",
       "url": "https://letterboxd.com/pridelightbourn/film/ramayana-rise-of-a-legend/",
       "slug": "ramayana-rise-of-a-legend",
-      "poster": "letterboxd/recent-1.jpg"
-    },
-    {
-      "title": "Club Kid",
-      "year": "2026",
-      "rating": 4.5,
-      "liked": true,
-      "rewatch": true,
-      "watchedDate": "2026-11-28",
-      "url": "https://letterboxd.com/pridelightbourn/film/club-kid/1/",
-      "slug": "club-kid",
-      "poster": "letterboxd/recent-2.jpg"
-    },
-    {
-      "title": "Our Hero, Balthazar",
-      "year": "2025",
-      "rating": 3.5,
-      "liked": false,
-      "rewatch": false,
-      "watchedDate": "2026-11-27",
-      "url": "https://letterboxd.com/pridelightbourn/film/our-hero-balthazar/",
-      "slug": "our-hero-balthazar",
-      "poster": "letterboxd/recent-3.jpg"
-    },
-    {
-      "title": "The Hunger Games: Catching Fire",
-      "year": "2013",
-      "rating": 4.5,
-      "liked": false,
-      "rewatch": false,
-      "watchedDate": "2026-11-25",
-      "url": "https://letterboxd.com/pridelightbourn/film/the-hunger-games-catching-fire/",
-      "slug": "the-hunger-games-catching-fire",
       "poster": "letterboxd/recent-4.jpg"
     }
   ],
