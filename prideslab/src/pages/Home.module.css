@@ -45,7 +45,8 @@
 
 .nav {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 8px 20px;
     font-size: 0.95rem;
 }
 
@@ -343,4 +344,90 @@
 .moreLink:focus-visible .moreArrow {
     transform: translateX(4px);
     color: #fff;
+}
+
+/* Education */
+
+.school {
+    padding-bottom: 8px;
+}
+
+.wordmark {
+    display: block;
+    width: min(100%, 360px);
+    height: auto;
+    margin: 0 0 26px;
+}
+
+/* On phones the full wordmark gets too small to read: shield + name instead */
+.schoolCompact {
+    display: none;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 20px;
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.schoolCompact img {
+    width: 40px;
+    height: 40px;
+}
+
+.subheading {
+    margin: 22px 0 12px;
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.affiliations {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-left: 1px solid var(--rule);
+}
+
+.affiliations li {
+    display: grid;
+    gap: 2px;
+    padding: 8px 0 8px 16px;
+    position: relative;
+}
+
+/* a small live cell marks each one */
+.affiliations li::before {
+    content: '';
+    position: absolute;
+    left: -4px;
+    top: 15px;
+    width: 7px;
+    height: 7px;
+    background: var(--cell);
+}
+
+.affiliationName {
+    font-weight: 700;
+}
+
+.affiliationParent {
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.affiliationFocus {
+    margin-top: 2px;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+@media (max-width: 560px) {
+    .wordmark {
+        display: none;
+    }
+
+    .schoolCompact {
+        display: flex;
+    }
 }

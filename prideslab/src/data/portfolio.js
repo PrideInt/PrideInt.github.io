@@ -107,6 +107,27 @@ export const research = [
     },
 ]
 
+export const education = [
+    {
+        name: 'Stony Brook Medicine',
+        school: 'Stony Brook University',
+        program: 'Graduate student, computational biomedicine', // TODO: your exact degree, e.g. 'M.S., Computational Biomedicine'
+        years: '', // TODO: e.g. '2025 - present'
+        // images live in public/education/
+        logo: 'education/sbm-wordmark.png',
+        shield: 'education/sbm-shield.png',
+        summary:
+            'An R1 research university in the State University of New York system, ' +
+            'home to Stony Brook Medicine and the Renaissance School of Medicine.',
+        // Where my research happens. `focus` is optional: a line on what you work on there.
+        research: [
+            { name: 'Department of Biomedical Informatics', parent: 'Renaissance School of Medicine', focus: '' },
+            { name: 'Renaissance School of Medicine', parent: 'Stony Brook Medicine', focus: '' },
+            { name: 'Department of Psychology', parent: 'Stony Brook University', focus: '' },
+        ],
+    },
+]
+
 export const about = [
     'I began coding at 10 years old because I wanted to make something cool in Minecraft. Started with Java, then rapidly ' + 
     'moved onto every other language under my belt since then. ' +

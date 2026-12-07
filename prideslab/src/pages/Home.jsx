@@ -5,9 +5,11 @@ import favicon from '../assets/pl.png'
 import LifeBackground from '../components/LifeBackground'
 import SidePanels from '../components/SidePanels'
 import Typewriter from '../components/Typewriter'
-import { about, links, pages, profile, projects, research } from '../data/portfolio'
+import { about, education, links, pages, profile, projects, research } from '../data/portfolio'
 
-const sections = ['projects', 'research', 'about', 'more', 'contact']
+const sections = ['projects', 'research', 'education', 'about', 'more', 'contact']
+
+const asset = (path) => `${import.meta.env.BASE_URL}${path}`
 
 // The site uses HashRouter, so "#projects" would be read as a route.
 // Scroll to sections in JS instead of using plain anchor links.
@@ -130,6 +132,39 @@ function Home() {
                                 </Entry>
                             ))}
                         </ol>
+                    </Typewriter>
+
+                    <Typewriter id="education" className={Styles.section}>
+                        <h2 className={Styles.heading}>Education</h2>
+                        {education.map((e) => (
+                            <article key={e.name} className={Styles.school}>
+                                <img className={Styles.wordmark} src={asset(e.logo)} alt={e.name} width="1130" height="246" />
+                                <div className={Styles.schoolCompact}>
+                                    <img src={asset(e.shield)} alt="" width="40" height="40" />
+                                    <span>{e.name}</span>
+                                </div>
+
+                                <div className={Styles.projectHead}>
+                                    <h3 className={Styles.projectTitle}>{e.program}</h3>
+                                    {e.years && <span className={Styles.year}>{e.years}</span>}
+                                </div>
+                                <p className={Styles.citation}>
+                                    {e.school}
+                                </p>
+                                <p className={Styles.description}>{e.summary}</p>
+
+                                <p className={Styles.subheading}>Research with</p>
+                                <ul className={Styles.affiliations}>
+                                    {e.research.map((r) => (
+                                        <li key={r.name}>
+                                            <span className={Styles.affiliationName}>{r.name}</span>
+                                            {r.parent && <span className={Styles.affiliationParent}>{r.parent}</span>}
+                                            {r.focus && <span className={Styles.affiliationFocus}>{r.focus}</span>}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </article>
+                        ))}
                     </Typewriter>
 
                     <Typewriter id="about" className={Styles.section}>
